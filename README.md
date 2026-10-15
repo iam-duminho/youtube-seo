@@ -47,7 +47,7 @@ AI_MODEL=deepseek-chat
 
 `AI_API_KEY` can be a key from OpenAI, Anthropic, Gemini, Groq, OpenRouter, Mistral, DeepSeek, xAI, Together, Azure OpenAI, Cursor (`cursor_...`), or another OpenAI-compatible tool. The matching provider names (`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `CURSOR_API_KEY`, and the others in `.env.example`) work when `AI_API_KEY` is empty.
 
-A Cursor key leaves the base URL empty. The bridge runs a local Cursor agent with no file tools and asks it for the JSON draft. The default model is `composer-2.5`. This path needs the Cursor app on the same machine, so it does not run inside the Docker web image.
+A Cursor key leaves the base URL empty. The bridge runs a local Cursor agent with no file tools and asks it for the JSON draft. The default model is `composer-2.5`. The Docker web image gives that agent a writable home at `/home/nextjs`, which is where it stores the run.
 
 Every model call goes through `src/lib/cursor-bridge.ts`. Without a key, the app still returns the built-in template.
 
