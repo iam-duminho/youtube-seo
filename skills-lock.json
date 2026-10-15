@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "copywriting": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "skillPath": "skills/content/copywriting/SKILL.md",
+      "computedHash": "30e1179965ad3900826cbf4cc5479bd858cd8abee7833f4db4dba7fbdceed2bd"
+    },
+    "video-marketing": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "skillPath": "skills/content/video/SKILL.md",
+      "computedHash": "908d0f9cd829aca19474f8cd4230062848af5ded572123179be4fe2632c235e4"
+    },
+    "youtube-seo": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platforms/youtube/SKILL.md",
+      "computedHash": "386bfa9f8b3e94230e51f2cdad4685ff661946cc554a18325a8857ce2f9d01ac"
+    }
+  }
+}
